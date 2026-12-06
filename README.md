@@ -164,45 +164,10 @@ npm --prefix client run dev
 Open **http://localhost:5173** in your browser. API health can be checked at **http://localhost:5000/health**.
 
 ### macOS / Linux Setup & Run
-
-```bash
-# Install
-python3 -m venv scorer/.venv
-scorer/.venv/bin/pip install -r scorer/requirements.txt
-npm --prefix server install
-npm --prefix client install
-
-# Terminal 1 (Scorer)
-cd scorer && .venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
-
-# Terminal 2 (Node API)
-npm --prefix server start
-
-# Terminal 3 (React UI)
-npm --prefix client run dev
-```
+ 
 
 ---
-
-## API Endpoints
-
-| Method | Path | Purpose | Sample Request / Query |
-| --- | --- | --- | --- |
-| `GET` | `/health` | Node API + Python scorer availability | — |
-| `POST` | `/api/jobs` | Create a job posting | `{ "title": "Frontend Developer Intern", "required_skills": ["React", "JavaScript", "HTML", "CSS"], "nice_to_have": ["Node.js", "Git"], "min_experience_years": 1 }` |
-| `GET` | `/api/jobs` | List jobs newest first with counts | — |
-| `GET` | `/api/jobs/:id` | Get single job + summary metrics | — |
-| `POST` | `/api/jobs/:id/candidates` | Upload 1+ `.txt`/`.pdf` resumes (max 2 MB each) | `multipart/form-data` field `resumes` |
-| `GET` | `/api/jobs/:id/candidates` | List ranked candidates for a job | `?status=shortlisted&minScore=50&sort=score` |
-| `PATCH` | `/api/candidates/:id` | Update candidate status and/or note | `{ "status": "shortlisted", "recruiter_note": "Strong React skills" }` |
-| `GET` | `/api/jobs/:id/report` | Self-contained printable HTML shortlist report | Returns `text/html` |
-
-Python Scorer internal endpoints:
-- `GET /health` -> `{ "status": "ok", "service": "hirelens-scorer" }`
-- `POST /score` -> accepts `{ job, resume_text }` and returns extracted profile + deterministic score
-- `POST /extract-pdf` -> accepts `multipart/form-data` `file` (`.pdf`) and returns extracted text via PyMuPDF
-
----
+ 
 
 ## Scoring Formula & Worked Examples
 
