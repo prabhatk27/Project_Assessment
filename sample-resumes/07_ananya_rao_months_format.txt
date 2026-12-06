@@ -1,0 +1,4 @@
+Ananya Rao
+ananya.rao@example.com | +91 97654 32109
+Experience: 18 months as a junior full-stack engineer.
+Skills: ReactJS, JavaScript, HTML5, CSS3, Node.js, Git, MongoDB

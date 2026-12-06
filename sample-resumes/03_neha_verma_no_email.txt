@@ -1,0 +1,6 @@
+Neha Verma
++91 90001 11223 | Bengaluru, India
+Summary: Frontend engineer with 2 years of experience building responsive SPAs.
+Skills: React, JS, HTML5, CSS3, NodeJS, Jest
+Education:
+B.E. Information Science (2018 - 2022)

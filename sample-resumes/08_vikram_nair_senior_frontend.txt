@@ -1,0 +1,6 @@
+Vikram Nair
+vikram.nair@example.com | +91 98220 44556
+Professional Summary: Senior frontend engineer with 4 years of experience leading UI teams.
+Skills: React, JavaScript, TypeScript, HTML, CSS, Node.js, Git, Next.js, Jest
+Education:
+B.Tech Electronics (2015 - 2019)

@@ -1,0 +1,4 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210
+Summary: Frontend developer with 1.5 years of experience building web apps.
+Skills: ReactJS, JavaScript, HTML5, Git, Figma

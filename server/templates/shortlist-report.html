@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HireLens Shortlist Report — {{JOB_TITLE}}</title>
+    <style>
+      @page {
+        margin: 18mm 16mm;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 32px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #0f172a;
+        background: #f8fafc;
+        line-height: 1.5;
+      }
+
+      .report-container {
+        max-width: 960px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 32px;
+      }
+
+      header.report-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid #0f172a;
+        margin-bottom: 24px;
+      }
+
+      .brand {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #2563eb;
+        margin-bottom: 4px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 24px;
+        color: #0f172a;
+      }
+
+      .meta-date {
+        font-size: 13px;
+        color: #475569;
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      .summary-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+
+      .summary-card {
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 14px 16px;
+        background: #f8fafc;
+      }
+
+      .summary-label {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #64748b;
+        margin-bottom: 4px;
+      }
+
+      .summary-value {
+        font-size: 22px;
+        font-weight: 700;
+        color: #0f172a;
+      }
+
+      .requirements-box {
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 14px 16px;
+        margin-bottom: 24px;
+        font-size: 13px;
+        color: #334155;
+      }
+
+      .requirements-box p {
+        margin: 4px 0;
+      }
+
+      h2 {
+        margin: 0 0 12px 0;
+        font-size: 17px;
+        color: #0f172a;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+      }
+
+      thead {
+        background: #f1f5f9;
+      }
+
+      th,
+      td {
+        border: 1px solid #cbd5e1;
+        padding: 10px 12px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #334155;
+      }
+
+      tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      td.num {
+        width: 40px;
+        text-align: center;
+        color: #64748b;
+      }
+
+      td.score {
+        font-weight: 700;
+        color: #15803d;
+        white-space: nowrap;
+      }
+
+      .sub {
+        font-size: 12px;
+        color: #64748b;
+        margin-top: 2px;
+      }
+
+      .empty-state {
+        border: 1px dashed #cbd5e1;
+        border-radius: 8px;
+        padding: 28px;
+        text-align: center;
+        color: #475569;
+        font-size: 15px;
+        background: #f8fafc;
+      }
+
+      footer.report-footer {
+        margin-top: 28px;
+        padding-top: 12px;
+        border-top: 1px solid #e2e8f0;
+        font-size: 12px;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+
+        .report-container {
+          border: none;
+          padding: 0;
+          max-width: 100%;
+        }
+
+        .summary-card {
+          background: #ffffff;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="report-container">
+      <header class="report-header">
+        <div>
+          <div class="brand">HireLens Recruiter Portal</div>
+          <h1>Shortlist Report: {{JOB_TITLE}}</h1>
+        </div>
+        <div class="meta-date">
+          <div>Generated on</div>
+          <strong>{{REPORT_DATE}}</strong>
+        </div>
+      </header>
+
+      <main>
+        <section aria-label="Summary Metrics" class="summary-grid">
+          <div class="summary-card">
+            <div class="summary-label">Total Applicants</div>
+            <div class="summary-value">{{TOTAL_APPLICANTS}}</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-label">Shortlisted Candidates</div>
+            <div class="summary-value">{{SHORTLISTED_COUNT}}</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-label">Min Experience</div>
+            <div class="summary-value">{{MIN_EXPERIENCE}} yrs</div>
+          </div>
+        </section>
+
+        <section aria-label="Role Requirements" class="requirements-box">
+          <p><strong>Required Skills:</strong> {{REQUIRED_SKILLS}}</p>
+          <p><strong>Nice-to-Have Skills:</strong> {{NICE_TO_HAVE}}</p>
+        </section>
+
+        <section aria-label="Shortlisted Candidates">
+          <h2>Shortlisted Candidates</h2>
+          {{SHORTLIST_CONTENT}}
+        </section>
+      </main>
+
+      <footer class="report-footer">
+        <span>HireLens Deterministic Candidate Shortlist</span>
+        <span>Confidential — Internal Recruiting Use</span>
+      </footer>
+    </div>
+  </body>
+</html>

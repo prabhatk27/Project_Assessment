@@ -1,0 +1,4 @@
+Arjun Mehta
+arjun.m@example.com
+Experience: 6 months as a backend intern.
+Skills: Python, Django, HTML, CSS, SQL

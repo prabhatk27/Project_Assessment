@@ -1,0 +1,4 @@
+Divya Sharma
+PRIYA.SHARMA@example.com | +91 95555 44444
+Summary: Frontend developer with 1 year of experience in UI components.
+Skills: React, HTML, CSS, Git

@@ -1,0 +1,6 @@
+Kabir Singh
+kabir.singh@example.com | +91 93333 22222
+Summary: Developer with 1 year of experience building digital analytics portals.
+Skills: JavaScript, HTML, CSS, GitHub, Reactive Forms
+Education:
+B.Sc Computer Science (2019 - 2022)

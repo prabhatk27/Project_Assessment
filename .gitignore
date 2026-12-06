@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Python virtual environments & caches
+venv/
+.venv/
+scorer/venv/
+scorer/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+client/.env
+server/.env
+scorer/.env
+
+# Runtime generated data & temporary uploads
+server/data/*.json
+!server/data/.gitkeep
+server/tmp/
+uploads/
+*.log
+
+# Build outputs
+client/dist/
+client/build/
+coverage/
+server/coverage/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

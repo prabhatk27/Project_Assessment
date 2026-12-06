@@ -1,0 +1,4 @@
+Karan Patel
+karan.patel@example.com
+Summary: Software developer with 2 years of experience shipping React dashboards.
+Skills: React, TypeScript, JavaScript, HTML, CSS, Git, Redux

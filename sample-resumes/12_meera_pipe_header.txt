@@ -1,0 +1,5 @@
+Meera Joshi | meera.joshi@example.com | +91 99887 76655
+Experience: 1 year
+Skills: React, JavaScript, HTML5, CSS3, Tailwind CSS
+Education:
+BCA (2020 - 2023)

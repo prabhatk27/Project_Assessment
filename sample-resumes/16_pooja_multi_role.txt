@@ -1,0 +1,8 @@
+Pooja Desai
+pooja.desai@example.com | +91 92222 11111
+Experience:
+- Frontend Intern at WebCraft: 6 months building React views
+- Web Developer Intern at PixelLabs: 6 months maintaining HTML5 and CSS3 pages
+Skills: React, JavaScript, HTML5, CSS3, Git
+Education:
+B.E. Computer Engineering (2019 - 2023)

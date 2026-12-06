@@ -1,0 +1,4 @@
+rahul garg
+rahul.garg@example.com | +91 90909 80808
+experience: 9 months as a frontend trainee
+skills: reactjs, js, html, css

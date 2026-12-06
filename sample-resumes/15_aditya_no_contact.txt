@@ -1,0 +1,3 @@
+Aditya Rao
+Summary: Full-stack developer with 2 years of experience in web applications.
+Skills: React, NodeJS, ExpressJS, MongoDB, JavaScript, HTML, CSS

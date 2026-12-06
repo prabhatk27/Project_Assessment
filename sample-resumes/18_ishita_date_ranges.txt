@@ -1,0 +1,7 @@
+Ishita Roy
+ishita.roy@example.com | +91 97777 66666
+Experience:
+Frontend Developer, NovaTech (Jan 2023 - Jul 2024)
+Skills: ReactJS, JavaScript, HTML, CSS, Git
+Education:
+B.Tech IT (Aug 2018 - May 2022)

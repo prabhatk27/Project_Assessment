@@ -1,0 +1,4 @@
+Siddharth Bose
+siddharth.bose@example.com | +91 94444 55555
+Summary: Backend engineer with 3+ years of experience building APIs and data pipelines.
+Skills: Python, FastAPI, PostgreSQL, Docker, Linux, Git, Node.js

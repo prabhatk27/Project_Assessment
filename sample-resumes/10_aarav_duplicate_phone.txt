@@ -1,0 +1,4 @@
+Aarav Malhotra
+aarav.malhotra@example.com | 9876543210
+Summary: Web developer with 1.5 years of experience in frontend delivery.
+Skills: ReactJS, JavaScript, HTML, CSS, Node

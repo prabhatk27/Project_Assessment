@@ -1,0 +1,7 @@
+Zara Khan
+zara.khan@example.com | +91 98888 12345
+Professional Experience:
+* 1.5 years of experience developing customer-facing React applications.
+* Collaborated with backend teams using Node.js and REST APIs.
+Technical Skills:
+* React, JavaScript, TypeScript, HTML, CSS, Node.js, Git, Vite

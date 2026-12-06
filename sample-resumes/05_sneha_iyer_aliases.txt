@@ -1,0 +1,5 @@
+Sneha Iyer
+sneha.iyer@example.com | +91 98111 22334
+Experience: 18 months
+Profile: Full-stack web developer focused on component libraries and REST APIs.
+Technical Skills: react.js, ES6, HTML5, CSS3, NodeJS, ExpressJS, Postgres, Git

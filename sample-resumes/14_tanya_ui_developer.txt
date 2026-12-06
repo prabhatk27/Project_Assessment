@@ -1,0 +1,4 @@
+Tanya Kapoor
+tanya.kapoor@example.com | +91 96666 77777
+Summary: UI developer with 1 year 6 months of experience crafting accessible interfaces.
+Skills: HTML5, CSS3, Sass, TailwindCSS, Figma, JavaScript, Git
